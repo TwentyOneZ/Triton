@@ -163,8 +163,9 @@ class ItemStackTranslationUtilsTest {
         assertFalse(translator.translateItem(translated, locale("pt_BR")).isModified());
     }
 
-    @Test
-    void recoversHiddenTooltipsOnlyForConfiguredPlayersAcrossFreshTranslators() {
+    @ParameterizedTest
+    @ValueSource(strings = {"fb88dd27-c2a0-3296-8ce7-9bdd93d5692c", "*"})
+    void recoversHiddenTooltipsForConfiguredPlayersOrWildcardAcrossFreshTranslators(String recoveryEntry) {
         String uuid = "fb88dd27-c2a0-3296-8ce7-9bdd93d5692c";
         Localized player = (Localized) Proxy.newProxyInstance(Localized.class.getClassLoader(),
                 new Class<?>[]{com.rexcantor64.triton.api.players.LanguagePlayer.class},
@@ -180,7 +181,7 @@ class ItemStackTranslationUtilsTest {
             original.setComponent(ComponentTypes.TOOLTIP_DISPLAY, hidden);
             for (int restart = 0; restart < 2; restart++) {
                 var translator = new ItemStackTranslationUtils(new MockAdventureParser(), new DefaultFeatureSyntax(),
-                        false, null, List.of(uuid));
+                        false, null, List.of(recoveryEntry));
                 var translated = translator.translateItem(original, player).getModified();
                 assertNotNull(translated);
                 assertEquals(1, lore(translated).size());

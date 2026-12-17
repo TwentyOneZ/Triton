@@ -306,7 +306,7 @@ public class ItemStackTranslationUtils {
 
     private boolean isEnchantmentComponentVisible(ModifiableItemStack item, ComponentType<ItemEnchantments> componentType, ItemEnchantments enchantments, Localized locale) {
         boolean recover = locale instanceof LanguagePlayer player
-                && recoverHiddenTooltipsFor.contains(player.getUUID().toString());
+                && (recoverHiddenTooltipsFor.contains("*") || recoverHiddenTooltipsFor.contains(player.getUUID().toString()));
         if (usesTooltipDisplay()) {
             return (recover || !isComponentHiddenInTooltipDisplay(item, componentType))
                     && !isComponentHiddenInTooltipDisplay(item, ComponentTypes.LORE)
