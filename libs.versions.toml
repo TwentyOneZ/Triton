@@ -1,16 +1,16 @@
 [versions]
 adventure = "5.2.0"
-asm = "9.11"
+asm = "9.11.1"
 bstats = "3.2.1"
-bungeecord = "1.21-R0.5-SNAPSHOT"
-folia = "26.1.2.build.8-stable"
+bungeecord = "1.21-R0.4"
+folia = "26.3.build.30-stable"
 junit = "6.1.3"
 libby = "2.1.0"
-packetevents = "2.14.0-triton"
+packetevents = "2.15.1-triton"
 paper = "26.3.build.181-stable"
 plugin-yml = "0.9.0"
 spigot = "26.2-R0.1-SNAPSHOT"
-velocity = "4.2.0"
+velocity = "4.4.1"
 
 [libraries]
 adventure-api = { group = "net.kyori", name = "adventure-api", version.ref = "adventure" }
@@ -27,8 +27,8 @@ bstats-velocity = { group = "org.bstats", name = "bstats-velocity", version.ref 
 bungeecord-api = { group = "net.md-5", name = "bungeecord-api", version.ref = "bungeecord" }
 bungeecord-proxy = { group = "net.md-5", name = "bungeecord-proxy", version.ref = "bungeecord" }
 folia = { group = "dev.folia", name = "folia-api", version.ref = "folia" }
-gson = { group = "com.google.code.gson", name = "gson", version = "2.14.0" }
-guava = { group = "com.google.guava", name = "guava", version = "33.7.2-jre" }
+gson = { group = "com.google.code.gson", name = "gson", version = "2.15.0" }
+guava = { group = "com.google.guava", name = "guava", version = "33.8.0-jre" }
 hikari = { group = "com.zaxxer", name = "HikariCP", version = "7.1.0" }
 jansi = { group = "org.fusesource.jansi", name = "jansi", version = "2.4.3" }
 jarrelocator = { group = "me.lucko", name = "jar-relocator", version = "1.7" }
@@ -43,8 +43,8 @@ libby-velocity = { group = "com.rexcantor64", name = "libby-velocity", version.r
 log4j-core = { group = "org.apache.logging.log4j", name = "log4j-core", version = "2.26.1" }
 lombok = { group = "org.projectlombok", name = "lombok", version = "1.18.48" }
 minimessage = { group = "net.kyori", name = "adventure-text-minimessage", version.ref = "adventure" }
-mysql-connector = { group = "com.mysql", name = "mysql-connector-j", version = "26.7.0" }
-netty-codec = { group = "io.netty", name = "netty-codec", version = "4.2.19.Final" }
+mysql-connector = { group = "com.mysql", name = "mysql-connector-j", version = "26.10.0" }
+netty-codec = { group = "io.netty", name = "netty-codec", version = "4.2.22.Final" }
 packetevents-api = { group = "com.github.retrooper", name = "packetevents-api", version.ref = "packetevents" }
 packetevents-bungeecord = { group = "com.github.retrooper", name = "packetevents-bungeecord", version.ref = "packetevents" }
 packetevents-netty-common = { group = "com.github.retrooper", name = "packetevents-netty-common", version.ref = "packetevents" }
